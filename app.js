@@ -31,6 +31,10 @@ mongoose.connect(process.env.MONGO_URL, {
   useUnifiedTopology: true,
 });
 
+// const uri = 'REMOVED';
+// mongoose.connect(uri, { useNewUrlParser: true, useUnifiedTopology: true });
+
+
 const db = mongoose.connection;
 
 db.on("error", console.error.bind(console, "MongoDB connection error:"));
