@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require("express");
 const mongoose = require("mongoose");
 const bodyParser = require("body-parser");
@@ -20,7 +21,7 @@ app.use(bodyParser.json());
 
 //////////////connection to database////////////////////
 mongoose.connect(
-  "REMOVED",
+  process.env.MONGO_URL,
   {
     useNewUrlParser: true,
     useUnifiedTopology: true,

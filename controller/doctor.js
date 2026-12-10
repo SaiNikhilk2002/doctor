@@ -68,7 +68,7 @@ const loginDoctor = async (req, res) => {
     // Generate a JWT token
     const token = jwt.sign(
       { id: doctor._id, email: doctor.email },
-      "your-secret-key"
+      process.env.JWT_SECRET
     );
 
     res.status(200).json({

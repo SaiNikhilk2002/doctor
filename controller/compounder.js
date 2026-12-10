@@ -63,7 +63,7 @@ const loginCompounder = async (req, res) => {
     // Generate a JWT token
     const token = jwt.sign(
       { id: compounder._id, email: compounder.email },
-      "your-secret-key",
+      process.env.JWT_SECRET,
       {
         expiresIn: "1h", // Token expiration time
       }
